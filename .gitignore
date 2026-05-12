@@ -1,0 +1,14 @@
+# Firebase
+.firebase/
+firebase-debug.log
+.firebaserc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if needed later)
+node_modules/
